@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Lora', sans-serif;
+}
+
+body{
+    background-color:#631f0b;
+    color:#509e06;
+    background-position: center;
+    background-attachment: fixed;
+    background-clip: border-box;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+header{
+    color:white;
+    text-align: center;
+    padding:30px;
+}
+
+h1{
+    font-size: 40px;
+    color: #2c9b10;
+    line-height: 100%;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+p{
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 160%;
+    font-size: 18px;
+    text-align: center;
+    
+}
+
+img{
+    border: 10px solid #3d7a2a;
+    width: 540px;
+    border-radius:10px;
+    margin:10px;
+}
